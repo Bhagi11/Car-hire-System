@@ -1,0 +1,9 @@
+[
+  {"carId":"C101","model":"Civic","brand":"Honda","available":true},
+  {"carId":"C102","model":"Corolla","brand":"Toyota","available":true},
+  {"carId":"C103","model":"Focus","brand":"Ford","available":true},
+  {"carId":"C104","model":"Model3","brand":"Tesla","available":true},
+  {"carId":"C105","model":"A3","brand":"Audi","available":false},
+  {"carId":"C106","model":"Polo","brand":"Volkswagen","available":true},
+  {"carId":"1045","model":"BMW C10","brand":"BMW","available":true}
+]
